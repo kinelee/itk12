@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lưu bút của LDK</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- https://www.programiz.com/online-compiler/9etpzklCG8Dcn -->
+
+<!-- 68 74 74 70 73 3A 2F 2F 77 77 77 2E 70 72 6F 67 72 61 6D 69 7A 2E 63 6F 6D 2F 6F 6E 6C 69 6E 65 2D 63 6F 6D 70 69 6C 65 72 2F 39 65 74 70 7A 6B 6C 43 47 38 44 63 6E -->
+
+
+<!-- Start Screen -->
+<div id="start-screen">
+  <input type="text" id="user-name" placeholder="Nhập mật mã của bạn" onkeydown="if(event.key === 'Enter') startApp()" style="padding: 12px 20px; font-size: 16px; border: 2px solid #ff4b9f; border-radius: 12px; margin-bottom: 15px; text-align: center; outline: none;">
+  
+  <button class="start-btn" onclick="startApp()" >
+    Bấm vào đây
+  </button>
+</div>
+
+<div class="card">
+
+  <!-- Audio -->
+  <audio id="bgm" src="music2.mp3" autoplay loop muted></audio>
+
+  <button onclick="toggleSound(event)" class="sound-btn fixed-btn">
+    🔇
+  </button>
+
+  <h1>👋 Xin chàoooo👋</h1>
+  <h2 id="name"></h2>
+
+  <p class="msg"> sadasdsadasdasdsadasdsdasdasds🎂💖</p>
+  <!-- <p class="msg">cxzcsdasdsadasd💖</p> -->
+
+  <img src="goodbye GIF.gif" alt="Birthday Image" class="gif card-img">
+
+</div>
+
+<!-- Confetti -->
+<canvas id="confetti"></canvas>
+
+<div id="scroll-reminder" class="scroll-reminder">
+  <span>⬇</span>
+</div>
+
+<!-- Letter -->
+<div class="letter-box">
+    <h2>Đôi lời muốn nói....</h2>
+
+  <p id="letter1" data-text="acv đasadasdsad sadasdasdsad."></p>
+
+  <p id="letter2" data-text="ádsadsad."></p>
+
+  <p id="letter3" data-text="ádsadsad"></p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script></body>
+</html>
